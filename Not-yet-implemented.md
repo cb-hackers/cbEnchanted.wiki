@@ -35,7 +35,7 @@ Lisäksi ääkköset ja muut erikoismerkit saattavat temppuilla.
 Kaikki valmista! :)
 
 ## Muisti
-- Kaikki valmista! :)
+Kaikki valmista! :)
 
 ## Hiiri ja näppäimistö
 - CloseInput
