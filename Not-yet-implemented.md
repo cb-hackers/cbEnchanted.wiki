@@ -1,25 +1,25 @@
 **This list is currently only in Finnish**
 
-Tyypit:
+## Tyypit
 - Insert
 - 64-bittisenä ConvertToInteger
 - 64-bittisenä ConvertToType
 
-Taulukot:
+## Taulukot
 - Redim
 - ClearArray
 
-Datalistat:
+## Datalistat
 - Read
 - Restore
 
-Matematiikka:
-- Kaikki valmista! :)
+## Matematiikka
+Kaikki valmista! :)
 
-Merkkijonot (teksti):
-- Kaikki valmista! :)
+## Merkkijonot (teksti)
+Kaikki valmista! :)
 
-Teksti ja tulostus:
+## Teksti ja tulostus
 - LoadFont
   - Lataa tällä hetkellä vain tiedoston nimen perusteella C:/Windows/Fonts/ tai /usr/share/fonts/ kansioista
 - DeleteFont
@@ -28,15 +28,16 @@ Teksti ja tulostus:
   - Tulostaa konsoliin. Ei luultavasti tulla toteuttamaan koskaan samalla tavalla kuin toimii CB:ssä.
 - Write
   - Tulostaa konsoliin. Ei luultavasti tulla toteuttamaan koskaan samalla tavalla kuin toimii CB:ssä.
-- Ääkköset ja muut erikoismerkit saattavat temppuilla.
 
-Tiedostot:
+Lisäksi ääkköset ja muut erikoismerkit saattavat temppuilla.
+
+## Tiedostot
+Kaikki valmista! :)
+
+## Muisti
 - Kaikki valmista! :)
 
-Muisti:
-- Kaikki valmista! :)
-
-Hiiri ja näppäimistö:
+## Hiiri ja näppäimistö
 - CloseInput
 - WaitKey()
   - Palauttaa väärän näppäinkoodin tällä hetkellä.
@@ -48,7 +49,7 @@ Hiiri ja näppäimistö:
 - GetKey
 - GetMouse
 
-Järjestelmä ja sekalaiset:
+## Järjestelmä ja sekalaiset
 - MakeError
   - Toimii vain Windowsin puolella
 - SaveProgram
@@ -61,13 +62,13 @@ Järjestelmä ja sekalaiset:
 - Errors
 - GetEXEName
 
-Äänet ja musiikki:
-- Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
+## Äänet ja musiikki
+Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 
-Videot:
-- Mitään ei ole toteutettu.
+## Videot
+Mitään ei ole toteutettu.
 
-Kuvat:
+## Kuvat:
 - SaveImage
 - DrawGhostImage
 - DefaultMask
@@ -76,25 +77,28 @@ Kuvat:
   - Komento parsitaan oikein, eli se ei kaada ohjelmaa, mutta se ei toimi.
 - ImagesOverlap
 - ImagesCollide
+
+### Lisäksi on seuraavia ongelmia
 - Kuvat saatetaan piirtää ehkä pikselin vääriin koordinaatteihin.
 - Animoitujen kuvien maskaus ei toimi.
 - Kuvat saatetaan leikata väärin, ainakin animoiduissa kuvissa on todettu tätä ongelmaa.
 
-Objektit:
+## Objektit
 - MirrorObject
 - ObjectLife
 - ObjectPickable pikselintarkasti
 - PixelPick
 - ObjectsOverlap
 - StopObject
-- Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
 
-Kamera:
+Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
+
+## Kamera
 - CameraFollow
 - CameraPick
 
-Kartta:
-- Kaikki valmista! :)
+## Kartta
+Kaikki valmista! :)
 
-Efektit:
-- Kaikki valmista! :)
+## Efektit
+Kaikki valmista! :)
