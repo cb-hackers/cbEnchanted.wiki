@@ -5,4 +5,4 @@
 * (natiivi) filudialogi
 * peliohjaintuki
 * äänen kelaus ! tarvisi tosi paljon demoilussa
-* doublepixel
+* doublepixel (nearest-neighbour scaling)
