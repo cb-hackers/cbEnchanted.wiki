@@ -3,3 +3,5 @@
 * Triangle **_DONE_**
 * and,or,xor,not binääreille. vaikka b eteen nimeykseen.
 * filudialogi
+* peliohjaintuki
+* äänen kelaus ! tarvisi tosi paljon demoilussa
