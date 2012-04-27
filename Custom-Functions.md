@@ -9,6 +9,7 @@ This is the wiki page for suggesting custom functions to cbEnchanted and to also
 * Äänen pituuden hakeminen
 * doublepixel (nearest-neighbour scaling)
 * OpenGL API
+* RenameFile / MoveFile
 
 ## Implemented custom functions
 * Triangle
