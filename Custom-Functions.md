@@ -10,6 +10,7 @@ This is the wiki page for suggesting custom functions to cbEnchanted and to also
 * doublepixel (nearest-neighbour scaling)
 * OpenGL API
 * RenameFile / MoveFile
+* LineWidth for setting drawing primitives outline width.
 
 ## Implemented custom functions
 * Triangle
