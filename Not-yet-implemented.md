@@ -21,7 +21,8 @@ Kaikki valmista! :)
 
 ## Teksti ja tulostus
 - LoadFont
-  - Lataa tällä hetkellä vain tiedoston nimen perusteella C:/Windows/Fonts/ tai /usr/share/fonts/ kansioista
+  - Linuxilla toimii fontin haku oikein, Windowsilla ei
+  - Alleviivausta ei vielä ole tuettu
 - DeleteFont
 - VerticalText
 - Print
@@ -50,8 +51,6 @@ Kaikki valmista! :)
 - GetMouse
 
 ## Järjestelmä ja sekalaiset
-- MakeError
-  - Toimii vain Windowsin puolella
 - SaveProgram
 - LoadProgram
 - GotoSavedLocation
@@ -59,8 +58,6 @@ Kaikki valmista! :)
 - Encrypt
 - Decrypt
 - CallDLL
-- Errors
-- GetEXEName
 
 ## Äänet ja musiikki
 Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
