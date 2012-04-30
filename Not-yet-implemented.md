@@ -41,8 +41,6 @@ Kaikki valmista! :)
 ## Hiiri ja näppäimistö
 - CloseInput
 - ShowMouse
-- SAFEEXIT
-  - ESC sammuttaa ohjelman aina DrawScreenissä. Jos ohjelmassa ei ole DrawScreeniä, ei ESC auta.
 - Input
 - GetKey
 - GetMouse
