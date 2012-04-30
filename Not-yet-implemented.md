@@ -40,8 +40,6 @@ Kaikki valmista! :)
 
 ## Hiiri ja näppäimistö
 - CloseInput
-- WaitKey()
-  - Palauttaa väärän näppäinkoodin tällä hetkellä.
 - WaitMouse
 - ShowMouse
 - SAFEEXIT
