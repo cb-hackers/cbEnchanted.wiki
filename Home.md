@@ -6,9 +6,12 @@ Suggestions for custom functions can be made [here][Custom-Functions]
 [Custom-functions]: https://github.com/VesQ/cbEnchanted/wiki/Custom-Functions
 
 ## How cbEnchanted differentiates from CoolBasic
-Besides using your video card potential to the fullest, there are some areas which you'll find to behave differently on cbEnchanted when compared to the regular CoolBasic. Most of these are not going to change, because they most likely are related to the functional difference between CPU and 3D card powered programs.
+Besides using your video card potential to the fullest, there are some areas which you'll find to behave differently on cbEnchanted when compared to the regular CoolBasic. Most of these are not going to change, because they most likely are related to the functional difference between CPU and 3D card powered programs or they are improved versions.
 
 * ESC doesn't close the program if there is no DrawScreen
 * VSync is always set off
 * PutPixel and PutPixel2 work the same way.
   - Without locking the buffer beforehand, these two operations are EXTREMELY slow
+* cbE doesn't throw Memory access violation, but crashes without error.
+  - Debug builds might get some assertion errors
+  - We plan to do checks for all possible errors and then report it with accurate error messages. The error messages can't have line numbers associated with them, though, as cbE doesn't have any clue about the structure of your human-readable source code.
