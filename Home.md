@@ -12,6 +12,8 @@ Besides using your video card potential to the fullest, there are some areas whi
 * VSync is always set off
 * PutPixel and PutPixel2 work the same way.
   - Without locking the buffer beforehand, these two operations are EXTREMELY slow
-* cbE doesn't throw Memory access violation, but crashes without error.
+* cbE doesn't throw Memory access violation.
   - Debug builds might get some assertion errors
   - We plan to do checks for all possible errors and then report it with accurate error messages. The error messages can't have line numbers associated with them, though, as cbE doesn't have any clue about the structure of your human-readable source code.
+  - If we haven't made the error check yet, the program will crash silently.
+  - Although if we HAVE made the error check, you will have the option to continue executing your program. We'll do our best to ensure your program will still work, even though some errors might have happened.
