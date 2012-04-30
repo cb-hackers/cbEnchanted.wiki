@@ -25,12 +25,8 @@ Kaikki valmista! :)
   - Alleviivausta ei vielä ole tuettu
 - DeleteFont
 - VerticalText
-- Print
-  - Tulostaa konsoliin. Ei luultavasti tulla toteuttamaan koskaan samalla tavalla kuin toimii CB:ssä.
-- Write
-  - Tulostaa konsoliin. Ei luultavasti tulla toteuttamaan koskaan samalla tavalla kuin toimii CB:ssä.
 
-Lisäksi ääkköset ja muut erikoismerkit saattavat temppuilla.
+Lisäksi merkit, jotka eivät kuulu standardi-ASCIIn piiriin (ASCII arvo yli 127), eivät toimi. Eli ääkköset eivät pelaa.
 
 ## Tiedostot
 Kaikki valmista! :)
