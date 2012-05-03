@@ -21,9 +21,7 @@ Kaikki valmista! :)
 
 ## Teksti ja tulostus
 - LoadFont
-  - Linuxilla toimii fontin haku oikein, Windowsilla ei
   - Alleviivausta ei vielä ole tuettu
-- DeleteFont
 - VerticalText
 
 Lisäksi merkit, jotka eivät kuulu standardi-ASCIIn piiriin (ASCII arvo yli 127), eivät toimi. Eli ääkköset eivät pelaa.
