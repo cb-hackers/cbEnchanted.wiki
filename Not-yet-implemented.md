@@ -75,8 +75,6 @@ Mitään ei ole toteutettu.
 - DrawGhostImage
 - DefaultMask
 - RotateImage
-- HotSpot
-  - Komento parsitaan oikein, eli se ei kaada ohjelmaa, mutta se ei toimi.
 - ImagesOverlap
 - ImagesCollide
 
