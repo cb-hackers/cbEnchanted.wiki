@@ -83,6 +83,16 @@ Mitään ei ole toteutettu.
 - Animoitujen kuvien maskaus ei toimi.
 - Kuvat saatetaan leikata väärin, ainakin animoiduissa kuvissa on todettu tätä ongelmaa.
 
+## Grafiikka
+- SCREEN ja cbSizable ei toimi
+- PickColor
+- ScreenGamma
+  * Parsitaan oikein, mutta ei käytetä.
+- Smooth2D
+- ScreenShot
+- ScreenDepth()
+- GFXModeExists()
+
 ## Objektit
 - MirrorObject
 - ObjectLife
