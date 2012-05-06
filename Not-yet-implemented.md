@@ -17,29 +17,12 @@
 Kaikki valmista! :)
 
 ## Merkkijonot (teksti)
-Nyt kun ääkköset pelaavat, merkkijonofunktiot eivät toimi välttämättä oikein. Alla olevassa listassa on funktiot, jotka eivät toimi ASCII-arvon ollessa yli 127:
-- Left
-- Right
-- Mid
-- Replace
-- InStr
-- Upper
-- Lower
-- Trim
-- LSet
-- RSet
-- Asc
-- Len
-- Flip
-- StrInsert
-- StrRemove
-- StrMove
-- CountWords (toimii luultavasti, mutta varmuudella ei voi sanoa. ASCII > 127 erottimena ei toimi)
-- GetWord (toimii luultavasti, mutta varmuudella ei voi sanoa. ASCII > 127 erottimena ei toimi)
+Kaikki valmista! :)
+
+...tosin emme ole vielä ihan 100% varmoja etteivät merkit joiden ASCII-arvo on yli 127 temppuile.
 
 ## Teksti ja tulostus
-- LoadFont
-  - Alleviivausta ei vielä ole tuettu
+- LoadFont alleviivauksen kera
 - VerticalText
 
 ## Tiedostot
@@ -71,7 +54,6 @@ Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 Mitään ei ole toteutettu.
 
 ## Kuvat:
-- DrawGhostImage
 - RotateImage
 - ImagesOverlap
 - ImagesCollide
