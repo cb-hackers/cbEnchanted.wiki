@@ -46,6 +46,7 @@ Kaikki valmista! :)
 - Encrypt
 - Decrypt
 - CallDLL
+  - Tämä ei tule toimimaan samalla tavalla kuin CB:n vastaava koskaan. cbE:lle tulee olemaan erilainen tapa luoda DLL-tiedostoja.
 
 ## Äänet ja musiikki
 Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
@@ -62,7 +63,7 @@ Mitään ei ole toteutettu.
 - SCREEN ja cbSizable ei toimi
 - PickColor
 - ScreenGamma
-  * Parsitaan oikein, mutta ei käytetä.
+  - Parsitaan oikein, mutta ei käytetä.
 - Smooth2D
 - ScreenShot
 - ScreenDepth()
