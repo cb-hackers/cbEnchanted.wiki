@@ -76,11 +76,6 @@ Mitään ei ole toteutettu.
 - ImagesOverlap
 - ImagesCollide
 
-### Lisäksi on seuraavia ongelmia
-- Kuvat saatetaan piirtää ehkä pikselin vääriin koordinaatteihin.
-- Animoitujen kuvien maskaus ei toimi.
-- Kuvat saatetaan leikata väärin, ainakin animoiduissa kuvissa on todettu tätä ongelmaa.
-
 ## Grafiikka
 - SCREEN ja cbSizable ei toimi
 - PickColor
