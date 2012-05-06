@@ -71,9 +71,7 @@ Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 Mitään ei ole toteutettu.
 
 ## Kuvat:
-- SaveImage
 - DrawGhostImage
-- DefaultMask
 - RotateImage
 - ImagesOverlap
 - ImagesCollide
