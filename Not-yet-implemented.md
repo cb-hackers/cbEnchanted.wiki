@@ -60,7 +60,6 @@ Mitään ei ole toteutettu.
 - ImagesCollide
 
 ## Grafiikka
-- SCREEN ja cbSizable ei toimi
 - PickColor
 - ScreenGamma
   - Parsitaan oikein, mutta ei käytetä.
