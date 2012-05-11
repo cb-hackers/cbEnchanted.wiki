@@ -55,7 +55,6 @@ Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 Mitään ei ole toteutettu.
 
 ## Kuvat:
-- RotateImage
 - ImagesOverlap
 - ImagesCollide
 
@@ -63,7 +62,6 @@ Mitään ei ole toteutettu.
 - PickColor
 - ScreenGamma
   - Parsitaan oikein, mutta ei käytetä.
-- Smooth2D
 - ScreenShot
 - ScreenDepth()
 - GFXModeExists()
