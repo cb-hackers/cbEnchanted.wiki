@@ -55,7 +55,6 @@ Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 Mitään ei ole toteutettu.
 
 ## Kuvat:
-- ImagesOverlap
 - ImagesCollide
 
 ## Grafiikka
