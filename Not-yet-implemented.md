@@ -71,7 +71,6 @@ Mitään ei ole toteutettu.
 - ObjectPickable pikselintarkasti
 - PixelPick
 - ObjectsOverlap
-- StopObject
 
 Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
 
