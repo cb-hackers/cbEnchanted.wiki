@@ -33,7 +33,6 @@ Kaikki valmista! :)
 
 ## Hiiri ja näppäimistö
 - CloseInput
-- ShowMouse
 - Input
 - GetKey
 - GetMouse
@@ -70,7 +69,7 @@ Mitään ei ole toteutettu.
 - ObjectLife
 - ObjectPickable pikselintarkasti
 - PixelPick
-- ObjectsOverlap
+- ObjectsOverlap pikselintarkasti
 
 Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
 
