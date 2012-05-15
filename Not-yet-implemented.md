@@ -68,7 +68,6 @@ Mitään ei ole toteutettu.
 
 ## Objektit
 - MirrorObject
-- ObjectLife
 - ObjectPickable pikselintarkasti
 - PixelPick
 - ObjectsOverlap pikselintarkasti
