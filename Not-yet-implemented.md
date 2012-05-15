@@ -1,5 +1,8 @@
 **This list is currently only in Finnish**
 
+## Ehtolauseet
+- Select ... Case merkkijonojen kanssa
+
 ## Tyypit
 - Insert
 - 64-bittisenä ConvertToInteger
