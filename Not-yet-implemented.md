@@ -6,8 +6,7 @@
 - 64-bittisenä ConvertToType
 
 ## Taulukot
-- Redim
-- ClearArray
+Kaikki valmista! :)
 
 ## Datalistat
 - Read
