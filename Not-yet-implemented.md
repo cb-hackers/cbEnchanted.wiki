@@ -1,8 +1,5 @@
 **This list is currently only in Finnish**
 
-## Ehtolauseet
-- Select ... Case merkkijonojen kanssa
-
 ## Tyypit
 - 64-bittisenä ConvertToInteger
 - 64-bittisenä ConvertToType
@@ -19,8 +16,6 @@ Kaikki valmista! :)
 
 ## Merkkijonot (teksti)
 Kaikki valmista! :)
-
-...tosin emme ole vielä ihan 100% varmoja etteivät merkit joiden ASCII-arvo on yli 127 temppuile.
 
 ## Teksti ja tulostus
 - LoadFont alleviivauksen kera
