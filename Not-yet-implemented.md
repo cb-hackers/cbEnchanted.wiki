@@ -4,7 +4,6 @@
 - Select ... Case merkkijonojen kanssa
 
 ## Tyypit
-- Insert
 - 64-bittisenä ConvertToInteger
 - 64-bittisenä ConvertToType
 
@@ -25,7 +24,6 @@ Kaikki valmista! :)
 
 ## Teksti ja tulostus
 - LoadFont alleviivauksen kera
-- VerticalText
 
 ## Tiedostot
 Kaikki valmista! :)
@@ -62,7 +60,6 @@ Mitään ei ole toteutettu.
 - PickColor
 - ScreenGamma
   - Parsitaan oikein, mutta ei käytetä.
-- ScreenShot
 - ScreenDepth()
 - GFXModeExists()
 
@@ -75,7 +72,6 @@ Mitään ei ole toteutettu.
 Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
 
 ## Kamera
-- CameraFollow
 - CameraPick
 
 ## Kartta
