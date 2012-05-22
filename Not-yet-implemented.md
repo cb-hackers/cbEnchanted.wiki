@@ -19,7 +19,6 @@ Kaikki valmista! :)
 
 ## Teksti ja tulostus
 - LoadFont alleviivauksen kera
-- CenterText
 
 ## Tiedostot
 Kaikki valmista! :)
