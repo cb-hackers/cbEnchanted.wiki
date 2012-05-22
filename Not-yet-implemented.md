@@ -40,6 +40,8 @@ Kaikki valmista! :)
   - En oikein usko että näitä edellistä kolmea tullaan toteuttamaan pitkään pitkään aikaan.
 - Encrypt
 - Decrypt
+- Crc32
+  - Toimii väärin
 - CallDLL
   - Tämä ei tule toimimaan samalla tavalla kuin CB:n vastaava koskaan. cbE:lle tulee olemaan erilainen tapa luoda DLL-tiedostoja.
 
