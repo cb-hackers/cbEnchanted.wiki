@@ -11,6 +11,7 @@ This is the wiki page for suggesting custom functions to cbEnchanted and to also
 * OpenGL API
 * RenameFile / MoveFile
 * LineWidth for setting drawing primitives outline width.
+* setObjectBlendMode
 
 ## Implemented custom functions
 * Triangle
