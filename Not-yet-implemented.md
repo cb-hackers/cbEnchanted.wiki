@@ -33,7 +33,7 @@ Kaikki valmista! :)
 - GetMouse
 
 ## Järjestelmä ja sekalaiset
-- SetWindow-komennon toista parametria ei huomioida
+- SetWindow-komennosta huomioidaan vain ensimmäinen parametri.
 - SaveProgram
 - LoadProgram
 - GotoSavedLocation
