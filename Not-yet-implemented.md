@@ -29,6 +29,9 @@
 ## Äänet ja musiikki
 Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 
+## Videot
+Mitään ei ole tehty :(
+
 ## Kuvat:
 - ImagesCollide
 
