@@ -1,30 +1,11 @@
 **This list is currently only in Finnish**
 
-## Tyypit
-- 64-bittisenä ConvertToInteger
-- 64-bittisenä ConvertToType
-
-## Taulukot
-Kaikki valmista! :)
-
 ## Datalistat
 - Read
 - Restore
 
-## Matematiikka
-Kaikki valmista! :)
-
-## Merkkijonot (teksti)
-Kaikki valmista! :)
-
 ## Teksti ja tulostus
 - LoadFont alleviivauksen kera
-
-## Tiedostot
-Kaikki valmista! :)
-
-## Muisti
-Kaikki valmista! :)
 
 ## Hiiri ja näppäimistö
 - CloseInput
@@ -48,9 +29,6 @@ Kaikki valmista! :)
 ## Äänet ja musiikki
 Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 
-## Videot
-Mitään ei ole toteutettu.
-
 ## Kuvat:
 - ImagesCollide
 
@@ -71,9 +49,3 @@ Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
 
 ## Kamera
 - CameraPick
-
-## Kartta
-Kaikki valmista! :)
-
-## Efektit
-Kaikki valmista! :)
