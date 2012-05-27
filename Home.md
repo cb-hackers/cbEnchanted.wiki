@@ -1,5 +1,6 @@
 **[Toteuttamattomat ominaisuudet](https://github.com/VesQ/cbEnchanted/wiki/Toteuttamattomat-ominaisuudet)**
-**[Erikoisuuksia ja eroavaisuuksia](https://github.com/VesQ/cbEnchanted/wiki/Erikoisuuksia-ja-eroavaisuuksia)
+
+**[Erikoisuuksia ja eroavaisuuksia](https://github.com/VesQ/cbEnchanted/wiki/Erikoisuuksia-ja-eroavaisuuksia)**
 
 **Note:** Because cbEnchanted is currently only used with Finnish programmers, this wiki will be mainly in Finnish. Should you need to have information in English, please contact me, VesQ. Contact information is found on my [GitHub account page](https://github.com/VesQ). Below you will find the README that should be packed along every release.
 
