@@ -1,0 +1,1 @@
+Siirretty suomenkieliselle wikisivulle tänne: [Toteuttamattomat ominaisuudet](https://github.com/VesQ/cbEnchanted/wiki/Toteuttamattomat-ominaisuudet)
