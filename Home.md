@@ -1,20 +1,29 @@
-Stuff that isn't yet implemented are found [here][Not-yet-implemented]
+**[Toteuttamattomat ominaisuudet](https://github.com/VesQ/cbEnchanted/wiki/Toteuttamattomat-ominaisuudet)**
+**[Erikoisuuksia ja eroavaisuuksia](https://github.com/VesQ/cbEnchanted/wiki/Erikoisuuksia-ja-eroavaisuuksia)
 
-Suggestions for custom functions can be made [here][Custom-Functions]
+**Note:** Because cbEnchanted is currently only used with Finnish programmers, this wiki will be mainly in Finnish. Should you need to have information in English, please contact me, VesQ. Contact information is found on my [GitHub account page](https://github.com/VesQ). Below you will find the README that should be packed along every release.
 
-[Not-yet-implemented]: https://github.com/VesQ/cbEnchanted/wiki/Not-yet-implemented
-[Custom-functions]: https://github.com/VesQ/cbEnchanted/wiki/Custom-Functions
+cbEnchanted pre-alpha README
+----------------------------
+cbEnchanted is a remake of CoolBasic beta runtime.
+The CBCompiler.exe files in this release are modified
+in such a way that only the old runtime is replaced
+with the new, cbEnchanted runtime. All the other parts
+of compiler is owned by Jukka Lavonen.
 
-## How cbEnchanted differentiates from CoolBasic
-Besides using your video card potential to the fullest, there are some areas which you'll find to behave differently on cbEnchanted when compared to the regular CoolBasic. Most of these are not going to change, because they most likely are related to the functional difference between CPU and 3D card powered programs or they are improved versions.
+All hail CoolBasic! http://www.coolbasic.com
 
-* ESC doesn't close the program if there is no DrawScreen
-* VSync is always set off. It is up to your graphics driver to force VSync, or you as a programmer to set proper Framelimit.
-* PutPixel and PutPixel2 work the same way.
-  - Without locking the buffer beforehand, these two operations are EXTREMELY slow
-* cbE doesn't throw Memory access violation.
-  - We plan to do checks for all possible errors and then report it with accurate error messages. The error messages can't have line numbers associated with them, though, as cbE doesn't have any clue about the structure of your human-readable source code.
-  - If we haven't made the error check yet, the program will crash silently.
-     * Although debug builds might get assertion errors beforehand. Please report your errors to us so we can fix the code!
-  - Although if we HAVE made the error check, you will have the option to continue executing your program. We'll do our best to ensure your program will still work, even though some errors might have happened.
-* Print and Write output goes to the console, not the program window. This is by design.
+Copyright (c) 2012 the cbEnchanted team:
+Jasse Lahdenperä
+Lassi Hämäläinen
+Vesa Laakso
+Marko Ranta
+PTapioK
+
+You may use these executables to create CoolBasic programs
+free of charge.
+
+This software is provided 'as-is', without
+any express or implied warranty. In no event will the
+authors be held liable for any damages arising from the use
+of this software.
