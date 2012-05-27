@@ -41,6 +41,7 @@ Mitään ei ole tehty :(
   - Parsitaan oikein, mutta ei käytetä.
 - ScreenDepth()
 - GFXModeExists()
+- Color ja ClsColor eivät tue viimeisenä parametrina 32-bittistä kokonaislukua, joka määrittelee väriarvon.
 
 ## Objektit
 - MirrorObject
