@@ -1,5 +1,3 @@
-**This list is currently only in Finnish**
-
 ## Datalistat
 - Read
 - Restore
