@@ -15,11 +15,11 @@ of compiler is owned by Jukka Lavonen.
 All hail CoolBasic! http://www.coolbasic.com
 
 Copyright (c) 2012 the cbEnchanted team:
-Jasse Lahdenperä
-Lassi Hämäläinen
-Vesa Laakso
-Marko Ranta
-PTapioK
+    Jasse Lahdenperä
+    Lassi Hämäläinen
+    Vesa Laakso
+    Marko Ranta
+    PTapioK
 
 You may use these executables to create CoolBasic programs
 free of charge.
