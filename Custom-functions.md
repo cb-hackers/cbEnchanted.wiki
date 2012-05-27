@@ -1,0 +1,1 @@
+Moved here: [cbEnchantedin omat funktiot](https://github.com/VesQ/cbEnchanted/wiki/cbEnchantedin-omat-funktiot)
