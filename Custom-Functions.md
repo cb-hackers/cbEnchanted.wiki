@@ -12,6 +12,9 @@ This is the wiki page for suggesting custom functions to cbEnchanted and to also
 * RenameFile / MoveFile
 * LineWidth for setting drawing primitives outline width.
 * setObjectBlendMode
+* Omat blendaussäännöt
+* Mahdollisuus piilottaa joko komentorivi-ikkuna tai peliruutu
+* Input erikseen komentorivi-ikkunalle
 
 ## Implemented custom functions
 * Triangle
