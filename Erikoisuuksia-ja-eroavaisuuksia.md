@@ -21,4 +21,4 @@
 ## Tunnettuja bugeja ja tekemättömiä ominaisuuksia
 Tekemättömät ominaisuukset on kasattu listaan tänne wikiin, ne löytyvät sivulta [Toteuttamattomat ominaisuudet](https://github.com/VesQ/cbEnchanted/wiki/Toteuttamattomat-ominaisuudet).
 
-Tunnetut bugit viimeisimmässä julkaisussa **(abc6d)** löytyvät [täältä GitHubista](https://github.com/VesQ/cbEnchanted/issues)
+Tunnetut bugit viimeisimmässä julkaisussa **(abc6d)** löytyvät [täältä GitHubista](https://github.com/VesQ/cbEnchanted/issues). Katso myös [suljetut ongelmat, jotka ovat tägätty "done-but-unreleased"](https://github.com/VesQ/cbEnchanted/issues?labels=bug%2Cdone-but-unreleased&page=1&state=closed).
