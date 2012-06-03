@@ -10,7 +10,7 @@
 - GetMouse
 
 ## Järjestelmä ja sekalaiset
-- SetWindow-komennosta huomioidaan vain ensimmäinen parametri.
+- SetWindow-komennon toinen parametri.
 - SaveProgram
 - LoadProgram
 - GotoSavedLocation
