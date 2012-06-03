@@ -6,8 +6,6 @@
 - LoadFont alleviivauksen kera
 
 ## Hiiri ja näppäimistö
-- CloseInput
-- Input
 - GetKey
 - GetMouse
 
