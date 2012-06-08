@@ -1,4 +1,3 @@
-
 ## Teksti ja tulostus
 - LoadFont alleviivauksen kera
 
@@ -10,8 +9,6 @@
   - En oikein usko että näitä edellistä kolmea tullaan toteuttamaan pitkään pitkään aikaan.
 - Encrypt
 - Decrypt
-- Crc32
-  - Toimii väärin
 
 ## Videot
 Mitään ei ole tehty :(
