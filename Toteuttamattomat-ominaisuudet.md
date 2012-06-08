@@ -1,13 +1,6 @@
-## Datalistat
-- Read
-- Restore
 
 ## Teksti ja tulostus
 - LoadFont alleviivauksen kera
-
-## Hiiri ja näppäimistö
-- GetKey
-- GetMouse
 
 ## Järjestelmä ja sekalaiset
 - SetWindow-komennon toinen parametri.
@@ -19,11 +12,6 @@
 - Decrypt
 - Crc32
   - Toimii väärin
-- CallDLL
-  - Tämä ei tule toimimaan samalla tavalla kuin CB:n vastaava koskaan. cbE:lle tulee olemaan erilainen tapa luoda DLL-tiedostoja.
-
-## Äänet ja musiikki
-Toimii, mutta buginen. Äänten striimaus saattaa kaataa ohjelmaa välillä.
 
 ## Videot
 Mitään ei ole tehty :(
@@ -44,8 +32,6 @@ Mitään ei ole tehty :(
 - ObjectPickable pikselintarkasti
 - PixelPick
 - ObjectsOverlap pikselintarkasti
-
-Lisäksi objektin piirrossa voi olla yhden pikselin heittoa johonkin suuntaan.
 
 ## Kamera
 - CameraPick
