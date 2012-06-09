@@ -17,6 +17,7 @@
 - cbE:llä kuvia ladattaessa kuvien alphaväri säilyy ennallaan. PNG-kuvat kannattaa siis tehdä niin, että siinä ei käytetä maskiväriä vaan alpha laitetaan jo itse kuvaan haluttuna määränä.
 - Smooth2D asettaa RotateImagen ja ResizeImagen lisäksi päälle multisamplauksen, jolloin piirtokomennot piirtyvät antialiasoituina ruudulle, kun ruudulle piirretään suoraan. Kuviin piirrettäessä multisamplaus ei toimi. Tämä ominaisuus vaatii kuitenkin SCREEN-komennon kutsumisen Smooth2D:n jälkeen. **Huom!** Jos käyttäjän näyttökortti ei tue multisamplausta, ohjelmasi saattaa kaatua.
 - Smooth2D asettaa myös fontit latautumaan antialiasoituina. Kun fontti on ladattu Smooth2D:n ollessa päällä, piirtyy sillä kirjoitettu teksti aina antialiasoituna.
+- Jos kuvien tai objektien piirtokoordinaatti on täsmälleen kahden pikselin välissä (eli liukuluku päättyy .5), niin eri koneiden näytönohjaimet voivat bugailla ja piirrellä kuvat väärin.
 
 ## Tunnettuja bugeja ja tekemättömiä ominaisuuksia
 Tekemättömät ominaisuukset on kasattu listaan tänne wikiin, ne löytyvät sivulta [Toteuttamattomat ominaisuudet](https://github.com/VesQ/cbEnchanted/wiki/Toteuttamattomat-ominaisuudet).
