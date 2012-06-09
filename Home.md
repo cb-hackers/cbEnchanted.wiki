@@ -24,7 +24,7 @@ Jasse Lahdenperä
 Lassi Hämäläinen
 Vesa Laakso
 Marko Ranta
-PTapioK
+Petri Karppinen
 ```
 
 You may use these executables to create CoolBasic programs
