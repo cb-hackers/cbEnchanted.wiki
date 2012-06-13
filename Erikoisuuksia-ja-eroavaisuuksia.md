@@ -19,6 +19,7 @@
 - `Smooth2D` asettaa myös fontit latautumaan antialiasoituina. Kun fontti on ladattu `Smooth2D`:n ollessa päällä, piirtyy sillä kirjoitettu teksti aina antialiasoituna.
 - Jos kuvien tai objektien piirtokoordinaatti on täsmälleen kahden pikselin välissä (eli liukuluku päättyy .5), niin eri koneiden näytönohjaimet voivat bugailla ja piirrellä kuvat väärin. Tätä koitetaan korjailla mutta melko hankalaa, kun ongelma ilmenee vain muutamilla koneilla.
 - `Timer()` palauttaa millisekunteina ajan siitä, kun cbE on pyörähtänyt käyntiin.
+- Kun `Smooth2D` on päällä, kuvien ja objektien piirto luultavasti bugaa, kun piirtokoordinaatit ovat kahden pikselin välissä. Ongelmalta välttyy kun tekee alunperin kuvia, joissa on vähintään yhden pikselin täysin läpinäkyvä reunus. Aiheesta on tehty bugiraportti [#76](https://github.com/VesQ/cbEnchanted/issues/76) mutta sitä ei oikein voi korjata `Smooth2D` tapauksessa.
 
 ## Tunnettuja bugeja ja tekemättömiä ominaisuuksia
 Tekemättömät ominaisuukset on kasattu listaan tänne wikiin, ne löytyvät sivulta [Toteuttamattomat ominaisuudet](https://github.com/VesQ/cbEnchanted/wiki/Toteuttamattomat-ominaisuudet).
