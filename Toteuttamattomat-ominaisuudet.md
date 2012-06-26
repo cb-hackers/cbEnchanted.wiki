@@ -29,6 +29,3 @@ Mitään ei ole tehty :(
 - ObjectPickable pikselintarkasti
 - PixelPick
 - ObjectsOverlap pikselintarkasti
-
-## Kamera
-- CameraPick
