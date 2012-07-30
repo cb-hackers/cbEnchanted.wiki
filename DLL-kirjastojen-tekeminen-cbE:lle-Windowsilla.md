@@ -57,5 +57,8 @@ DLL on käännettävä samalla VC:n runtimen versiolla kuin cbE:kin ja on käyte
 
 Esimerkki DLL-kirjastosta projektitiedostoineen löytyy cbE:n repositorystä tests/cbeDLLTest kansiosta. Siihen liittyvä CB:n lähdekoodi löytyy tiedostosta tests/customfunctiodll.cb.
 
+## Virheiden etsintä
+Virheilmoitukset kuten assertion internalStack.empty(), Unsupported operation/cast ja ohjelman edetessä tuleva suuri määrä "INFO: Stack resized" ilmoituksia johtuvat usein CB:n headereiden ja custom funktioiden välisistä eroista. Headeriin on lisätty parametrejä joita ei oteta pinosta pois funktiossa tai funktion lopussa ei tyrkätä pinoon palautusarvoa tai se tyrkätään useaan kertaan.
+
 ## Muuta
 Valitukset ja kysymykset koskien tätä ohjetta (joka on hieman vielä keskeneräinen) voi esittää cbE:n IRC-kanavalla **#cbe**.
