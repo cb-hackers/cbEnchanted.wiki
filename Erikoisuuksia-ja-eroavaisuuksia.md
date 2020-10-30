@@ -1,4 +1,4 @@
-**Note:** Because cbEnchanted is currently only used with Finnish programmers, this page will be only in Finnish. Should you need to have this list in English, please contact me, VesQ. Contact information is found on my [GitHub account page](https://github.com/VesQ)
+**Note:** Because cbEnchanted is currently only used with Finnish programmers, this page will be only in Finnish. Should you need to have this list in English, please use Google Translate.
 
 ## cbEnchantedin erikoisuuksia, miten cbE eroaa wanhasta CB:stä
 - Tuetut ääniformaatit / äänitiedostojen tiedostopäätteet ovat [Allegron manuaalin mukaan](http://liballeg.org/a5docs/5.0.6/acodec.html#al_init_acodec_addon) **.wav**, **.flac**, **.ogg**, **.it**, **.mod** ja **.xm**.
